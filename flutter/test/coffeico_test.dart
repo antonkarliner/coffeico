@@ -40,15 +40,34 @@ void main() {
     Coffeico.cafec_flower,
     Coffeico.cupping_bowl,
     Coffeico.fellow_stagg,
+    Coffeico.hand_grinder,
+    Coffeico.gooseneck_kettle,
+    Coffeico.coffee_scale,
+    Coffeico.coffee_server,
+    Coffeico.paper_filter,
+    Coffeico.wave_filter,
+    Coffeico.refractometer,
+    Coffeico.coffee_cherry,
+    Coffeico.coffee_branch,
+    Coffeico.coffee_farm,
+    Coffeico.roast_date,
+    Coffeico.frozen_beans,
+    Coffeico.decaf,
+    Coffeico.process_washed,
+    Coffeico.process_natural,
+    Coffeico.process_honey,
+    Coffeico.process_anaerobic,
+    Coffeico.process_wet_hulled,
+    Coffeico.drying_bed,
   ];
 
   test('exports all stable codepoints in order', () {
-    expect(icons, hasLength(35));
+    expect(icons, hasLength(54));
     expect(
       icons.map((icon) => icon.codePoint),
-      orderedEquals(List<int>.generate(35, (index) => 0xf101 + index)),
+      orderedEquals(List<int>.generate(54, (index) => 0xf101 + index)),
     );
-    expect(icons.map((icon) => icon.codePoint).toSet(), hasLength(35));
+    expect(icons.map((icon) => icon.codePoint).toSet(), hasLength(54));
   });
 
   test('uses the renamed package font asset', () {
@@ -65,9 +84,13 @@ void main() {
     expect(Coffeico.cafec_flower.codePoint, 0xf121);
     expect(Coffeico.cupping_bowl.codePoint, 0xf122);
     expect(Coffeico.fellow_stagg.codePoint, 0xf123);
+    expect(Coffeico.hand_grinder.codePoint, 0xf124);
+    expect(Coffeico.coffee_scale.codePoint, 0xf126);
+    expect(Coffeico.drying_bed.codePoint, 0xf136);
   });
 
   test('retains the original library filename as a compatibility export', () {
     expect(compatibility.Coffeico.aeropress, Coffeico.aeropress);
+    expect(compatibility.Coffeico.process_honey, Coffeico.process_honey);
   });
 }

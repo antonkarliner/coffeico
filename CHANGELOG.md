@@ -1,3 +1,14 @@
+## 1.2.0
+
+- Add 19 icons, bringing the collection to 54. All existing names and
+  codepoints are unchanged.
+- Brewing equipment includes `hand_grinder`, `gooseneck_kettle`, `coffee_scale`,
+  `coffee_server`, `paper_filter`, `wave_filter` and `refractometer`.
+- Origin and storage icons include `coffee_cherry`, `coffee_branch`,
+  `coffee_farm`, `roast_date`, `frozen_beans` and `decaf`.
+- Processing icons include `process_washed`, `process_natural`, `process_honey`,
+  `process_anaerobic`, `process_wet_hulled` and `drying_bed`.
+
 ## 1.1.0
 
 - Add the Fellow Stagg pour-over dripper icon, `fellow_stagg`.

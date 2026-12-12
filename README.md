@@ -1,7 +1,7 @@
 # Coffeico Plus
 
-Coffeico Plus is a maintained Flutter icon font for coffee brewing methods,
-equipment, beans, bags, and cupping. It continues
+Coffeico Plus is a maintained Flutter font with [54 icons](flutter/README.md#included-icons)
+for coffee brewing, equipment, beans, origin, processing, and cupping. It continues
 [Coffeico](https://github.com/typomanka/coffeico), originally created by
 [typomanka](https://github.com/typomanka), while preserving its `Coffeico`
 class, icon names, and codepoints.

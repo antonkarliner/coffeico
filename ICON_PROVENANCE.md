@@ -16,6 +16,15 @@ package's compatibility contract.
 | `0031` | Added in fork commit `1106586` (2026-05-27) | Original fork work by Anton Karliner |
 | `0032`–`0034` | Added in fork commit `26843ab` (2026-08-12) | Original fork work by Anton Karliner |
 | `0035` | Fellow Stagg pour-over dripper | Original drawing for Coffeico Plus |
+| `0036`–`0037` | Hand grinder and gooseneck kettle, 1.2.0 | Original drawings for Coffeico Plus |
+| `0038` | Digital coffee scale, 1.2.0 | Redrawn for the 24-unit grid using the Timer.Coffee landing page scale as a reference |
+| `0039`–`0045` | Equipment, cherries, branch and farm, 1.2.0 | Original drawings for Coffeico Plus |
+| `0046`–`0049`, `0051`, `0053` | Roast date, frozen beans, decaf, washed, honey and wet-hulled, 1.2.0 | Drawings for Coffeico Plus incorporating the bean from `0009` by Sergey Nikolaev |
+| `0050`, `0052`, `0054` | Natural, anaerobic and drying bed, 1.2.0 | Original drawings for Coffeico Plus |
+
+The scale reference was `public/assets/icons/coffee_scales.svg` in
+`timer-coffee-landing-2` (Anton Karliner, commit `66909c4`). The new SVG
+uses independently drawn outlines for the platform and digital display.
 
 Names including AeroPress, Chemex, Hario, Kalita, Origami, Wilfa, Tricolate,
 Pulsar, UFO, Orea, April, Ceado, OXO, Timemore, Espro, Weber Workshops, Fellow, and

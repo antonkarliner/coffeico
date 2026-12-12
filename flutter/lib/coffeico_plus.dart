@@ -256,4 +256,137 @@ class Coffeico {
     fontFamily: _fontFamily,
     fontPackage: _fontPackage,
   );
+
+  /// The `hand_grinder` icon.
+  static const IconData hand_grinder = IconData(
+    0xf124,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// The `gooseneck_kettle` icon.
+  static const IconData gooseneck_kettle = IconData(
+    0xf125,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// The `coffee_scale` icon.
+  static const IconData coffee_scale = IconData(
+    0xf126,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// The `coffee_server` icon.
+  static const IconData coffee_server = IconData(
+    0xf127,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// The `paper_filter` icon.
+  static const IconData paper_filter = IconData(
+    0xf128,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// The `wave_filter` icon.
+  static const IconData wave_filter = IconData(
+    0xf129,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// The `refractometer` icon.
+  static const IconData refractometer = IconData(
+    0xf12a,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// The `coffee_cherry` icon.
+  static const IconData coffee_cherry = IconData(
+    0xf12b,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// The `coffee_branch` icon.
+  static const IconData coffee_branch = IconData(
+    0xf12c,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// The `coffee_farm` icon.
+  static const IconData coffee_farm = IconData(
+    0xf12d,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// The `roast_date` icon.
+  static const IconData roast_date = IconData(
+    0xf12e,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// The `frozen_beans` icon.
+  static const IconData frozen_beans = IconData(
+    0xf12f,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// The `decaf` icon.
+  static const IconData decaf = IconData(
+    0xf130,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// The `process_washed` icon.
+  static const IconData process_washed = IconData(
+    0xf131,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// The `process_natural` icon.
+  static const IconData process_natural = IconData(
+    0xf132,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// The `process_honey` icon.
+  static const IconData process_honey = IconData(
+    0xf133,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// The `process_anaerobic` icon.
+  static const IconData process_anaerobic = IconData(
+    0xf134,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// The `process_wet_hulled` icon.
+  static const IconData process_wet_hulled = IconData(
+    0xf135,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// The `drying_bed` icon.
+  static const IconData drying_bed = IconData(
+    0xf136,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
 }
