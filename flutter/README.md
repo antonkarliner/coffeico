@@ -42,8 +42,8 @@ Icons inherit the usual `Icon` size and color properties.
   `bee_house_dripper`, `phin_filter`, `neapolitan_flip_pot`, `moka_pot`,
   `siphon_brewer`, `cezve`, `tricolate`, `pulsar`, `ufo_dripper`,
   `orea_brewer`, `april_brewer`, `ceado_hoop_brewer`, `oxo_rapid_brewer`,
-  `timermore_b75`, `espro_bloom`, `wilfa_svart`, `weber_workshops_bird`, and
-  `cafec_flower`.
+  `timermore_b75`, `espro_bloom`, `wilfa_svart`, `weber_workshops_bird`,
+  `cafec_flower`, and `fellow_stagg`.
 - Coffee and equipment: `bean`, `coffee_maker`, `portafilter`, `bag`,
   `bag_with_bean`, `menu`, and `cupping_bowl`.
 

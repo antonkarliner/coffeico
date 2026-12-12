@@ -15,9 +15,10 @@ package's compatibility contract.
 | `0029`–`0030` | Added in fork commit `6f160c4` (2026-05-26) | Original fork work by Anton Karliner |
 | `0031` | Added in fork commit `1106586` (2026-05-27) | Original fork work by Anton Karliner |
 | `0032`–`0034` | Added in fork commit `26843ab` (2026-08-12) | Original fork work by Anton Karliner |
+| `0035` | Fellow Stagg pour-over dripper | Original drawing for Coffeico Plus |
 
 Names including AeroPress, Chemex, Hario, Kalita, Origami, Wilfa, Tricolate,
-Pulsar, UFO, Orea, April, Ceado, OXO, Timemore, Espro, Weber Workshops, and
+Pulsar, UFO, Orea, April, Ceado, OXO, Timemore, Espro, Weber Workshops, Fellow, and
 CAFEC may be trademarks of their respective owners. They are used only to
 identify the equipment or visual subject depicted by an icon. Coffeico Plus is
 an independent project and is not affiliated with or endorsed by those owners.

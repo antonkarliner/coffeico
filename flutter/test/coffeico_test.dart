@@ -39,15 +39,16 @@ void main() {
     Coffeico.weber_workshops_bird,
     Coffeico.cafec_flower,
     Coffeico.cupping_bowl,
+    Coffeico.fellow_stagg,
   ];
 
   test('exports all stable codepoints in order', () {
-    expect(icons, hasLength(34));
+    expect(icons, hasLength(35));
     expect(
       icons.map((icon) => icon.codePoint),
-      orderedEquals(List<int>.generate(34, (index) => 0xf101 + index)),
+      orderedEquals(List<int>.generate(35, (index) => 0xf101 + index)),
     );
-    expect(icons.map((icon) => icon.codePoint).toSet(), hasLength(34));
+    expect(icons.map((icon) => icon.codePoint).toSet(), hasLength(35));
   });
 
   test('uses the renamed package font asset', () {
@@ -63,6 +64,7 @@ void main() {
     expect(Coffeico.weber_workshops_bird.codePoint, 0xf120);
     expect(Coffeico.cafec_flower.codePoint, 0xf121);
     expect(Coffeico.cupping_bowl.codePoint, 0xf122);
+    expect(Coffeico.fellow_stagg.codePoint, 0xf123);
   });
 
   test('retains the original library filename as a compatibility export', () {

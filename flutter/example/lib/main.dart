@@ -13,6 +13,7 @@ class CoffeicoExample extends StatelessWidget {
     ('Weber Workshops bird', Coffeico.weber_workshops_bird),
     ('CAFEC flower', Coffeico.cafec_flower),
     ('Cupping bowl', Coffeico.cupping_bowl),
+    ('Fellow Stagg', Coffeico.fellow_stagg),
   ];
 
   @override

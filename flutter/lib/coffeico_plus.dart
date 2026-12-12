@@ -249,4 +249,11 @@ class Coffeico {
     fontFamily: _fontFamily,
     fontPackage: _fontPackage,
   );
+
+  /// The `fellow_stagg` icon.
+  static const IconData fellow_stagg = IconData(
+    0xf123,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
 }

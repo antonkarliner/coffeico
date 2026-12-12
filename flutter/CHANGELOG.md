@@ -1,3 +1,7 @@
+## 1.1.0
+
+- Add the Fellow Stagg pour-over dripper icon, `fellow_stagg`.
+
 ## 1.0.1
 
 - Credit typomanka, the creator of the original Coffeico package, in the
